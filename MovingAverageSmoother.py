@@ -49,9 +49,6 @@ class Doctor:
     def __str__(self):
         return "Dr Name: " + self.name + ", Specialty: " + self.specialty + ", Age: " + str(self.age)
 
-    def __repr__(self):
-        return "Doctor(" + self.name + ", " + str(self.age) + ", " + self.specialty + ")"
-
 
 class Nurse:
     def __init__(self, name, age):
@@ -60,9 +57,6 @@ class Nurse:
 
     def __str__(self):
         return "Nurse Name: " + self.name + ", Age: " + str(self.age)
-
-    def __repr__(self):
-        return "Nurse(" + self.name + ", " + str(self.age) + ")"
 
 
 myHospital = Hospital("St Georges Hospital")
@@ -85,8 +79,6 @@ myHospital.print_doctors()
 
 print("All nurses:")
 myHospital.print_nurses()
-
-print(myHospital.staff)
 
 name = input("Enter the name of the doctor you want to search for: ")
 found = myHospital.search_for_doctor(name)
